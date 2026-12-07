@@ -11,6 +11,8 @@
 * 3D Data Processing
 * Time Series
 * VLMs
+* LLMs
+* ALMs
 * Data Science
 * Web Scraping
 * Anti-Bot systems
