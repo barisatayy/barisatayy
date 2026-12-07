@@ -6,38 +6,21 @@
 
 ---
 ## **Skills**
-* Machine Learning
-* Deep Learning
-* Data Science
-* Image Processing
 * Computer Vision
-* Times Series Forecasting
-
-## **Programming languages**
-* Python
-* Java
-
-## **Tools**
-* NumPy
-* Pandas
-* Matplotlib
-* Seaborn
-* Selenium
-* Sklearn
-* Tensorflow
-* Keras
-* PyTorch
-* Opencv
-* Tkinter
-* Streamlit
-
-## **Frameworks**
-* Flask
-
-## **Web**
-* HTML
-* CSS
-* JS
+* Deep Learning
+* Machine Learning
+* Multi-Object Tracking
+* Image Processing
+* 3D Data Processing
+* Time Series
+* VLMs
+* Data Science
+* Web Scraping
+* Anti-Bot systems
+* LLM Orchestration and Structured Extraction
+* AI Agents & Automation Workflows
+* Browser & TLS Fingerprinting, WAF Bypass
+* Model Quantization & Inference Optimization
 
 ---
 
